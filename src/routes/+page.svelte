@@ -1,6 +1,6 @@
 <script lang="ts">
-	import LoginForm from '$lib/components/LoginForm/index.svelte';
-	import LogoutButton from '$lib/components/LogoutButton/index.svelte';
+	import LoginForm from '#lib/components/LoginForm/index.svelte';
+	import LogoutButton from '#lib/components/LogoutButton/index.svelte';
 
 	let { data } = $props();
 	const { session } = data;

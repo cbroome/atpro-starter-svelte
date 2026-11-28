@@ -1,4 +1,4 @@
-import { getSession } from '$lib/auth/session';
+import { getSession } from '#lib/auth/session';
 
 export const load = async ({ cookies }) => {
 	const session = await getSession(cookies);

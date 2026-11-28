@@ -1,4 +1,4 @@
-import { getOAuthClient, SCOPE } from '$lib/auth/client';
+import { getOAuthClient, SCOPE } from '#lib/auth/client';
 
 import { error } from '@sveltejs/kit';
 

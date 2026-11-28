@@ -1,4 +1,4 @@
-import { getOAuthClient } from '$lib/auth/client';
+import { getOAuthClient } from '#lib/auth/client';
 import type { RequestHandler } from '@sveltejs/kit';
 import { redirect } from '@sveltejs/kit';
 

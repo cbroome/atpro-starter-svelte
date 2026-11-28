@@ -1,4 +1,4 @@
-import { getOAuthClient } from '$lib/auth/client';
+import { getOAuthClient } from '#lib/auth/client';
 import { redirect, type RequestHandler } from '@sveltejs/kit';
 
 const PUBLIC_URL = process.env.PUBLIC_URL || 'http://127.0.0.1:5173';
